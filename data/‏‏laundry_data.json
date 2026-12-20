@@ -1,0 +1,3446 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "123",
+      "name": "مدير النظام العام",
+      "role": "مدير",
+      "perms": [
+        "all"
+      ]
+    },
+    {
+      "username": "staff",
+      "password": "123",
+      "name": "موظف الاستقبال",
+      "role": "موظف",
+      "perms": [
+        "dashboard",
+        "pos",
+        "orders",
+        "customers",
+        "prices",
+        "cashbox"
+      ]
+    },
+    {
+      "username": "cashier2",
+      "password": "123",
+      "name": "محاسب الوردية المسائية",
+      "role": "محاسب",
+      "perms": [
+        "dashboard",
+        "pos",
+        "orders",
+        "customers",
+        "cashbox",
+        "reports"
+      ]
+    },
+    {
+      "username": "tailor_lead",
+      "password": "123",
+      "name": "مسؤول الخياطة والصيانة",
+      "role": "فني",
+      "perms": [
+        "dashboard",
+        "orders",
+        "prices",
+        "assets"
+      ]
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "زبون نقدي عام",
+      "phone": "0900000000",
+      "address": "دمشق - المزة أوتوستراد",
+      "debt": 0,
+      "creditBalance": 0
+    },
+    {
+      "id": 2,
+      "name": "أحمد الخوري",
+      "phone": "0933111222",
+      "address": "دمشق - القصاع - شارع الأمين",
+      "debt": 45,
+      "creditBalance": 0
+    },
+    {
+      "id": 3,
+      "name": "سارة الحلبي",
+      "phone": "0944223344",
+      "address": "حلب - الفرقان - دخلة 4",
+      "debt": 0,
+      "creditBalance": 65
+    },
+    {
+      "id": 4,
+      "name": "محمود النجار",
+      "phone": "0955334455",
+      "address": "حمص - الإنشاءات - بناء النور",
+      "debt": 75,
+      "creditBalance": 0
+    },
+    {
+      "id": 5,
+      "name": "ليلى الشامي",
+      "phone": "0966445566",
+      "address": "دمشق - أبو رمانة - ساحة المدفع",
+      "debt": 0,
+      "creditBalance": 95
+    },
+    {
+      "id": 6,
+      "name": "طارق درويش",
+      "phone": "0988556677",
+      "address": "اللاذقية - المشروع السابع",
+      "debt": 32.5,
+      "creditBalance": 0
+    },
+    {
+      "id": 7,
+      "name": "نور الدين المصري",
+      "phone": "0999667788",
+      "address": "دمشق - جرمانا - ساحة السيوف",
+      "debt": 0,
+      "creditBalance": 40
+    },
+    {
+      "id": 8,
+      "name": "فندق الشام للأعمال",
+      "phone": "0112233445",
+      "address": "دمشق - ساحة المحافظة",
+      "debt": 180,
+      "creditBalance": 120
+    },
+    {
+      "id": 9,
+      "name": "عيادة الياسمين الطبية",
+      "phone": "0116677889",
+      "address": "دمشق - المالكي - شارع الجلاء",
+      "debt": 0,
+      "creditBalance": 85
+    },
+    {
+      "id": 10,
+      "name": "مكتب هندسة العمارة",
+      "phone": "0944889900",
+      "address": "حماة - شارع العلمين",
+      "debt": 54,
+      "creditBalance": 0
+    },
+    {
+      "id": 11,
+      "name": "ريم العبدالله",
+      "phone": "0932445566",
+      "address": "دمشق - كفرسوسة - فيلات غربية",
+      "debt": 18,
+      "creditBalance": 0
+    },
+    {
+      "id": 12,
+      "name": "سامر الحسن",
+      "phone": "0956778899",
+      "address": "طرطوس - الكورنيش البحري",
+      "debt": 0,
+      "creditBalance": 50
+    },
+    {
+      "id": 13,
+      "name": "د. هدى الكردي",
+      "phone": "0935112233",
+      "address": "دمشق - الروضة - شارع الباكستان",
+      "debt": 28,
+      "creditBalance": 0
+    },
+    {
+      "id": 14,
+      "name": "شركة الأفق التجارية",
+      "phone": "0115544332",
+      "address": "دمشق - البرامكة - بناء 19",
+      "debt": 92,
+      "creditBalance": 70
+    },
+    {
+      "id": 15,
+      "name": "مازن الشيخ",
+      "phone": "0987654321",
+      "address": "حلب - حلب الجديدة - ساحة الكواكبي",
+      "debt": 0,
+      "creditBalance": 35
+    },
+    {
+      "id": 16,
+      "name": "ناديا الجندي",
+      "phone": "0949123456",
+      "address": "دمشق - المهاجرين - جادة المدفع",
+      "debt": 41.5,
+      "creditBalance": 0
+    },
+    {
+      "id": 17,
+      "name": "فراس العلي",
+      "phone": "0962334477",
+      "address": "حمص - الحميدية - شارع السوق",
+      "debt": 0,
+      "creditBalance": 55
+    },
+    {
+      "id": 18,
+      "name": "مركز النخبة للضيافة",
+      "phone": "0118899776",
+      "address": "دمشق - الشعلان - شارع الثورة",
+      "debt": 135,
+      "creditBalance": 90
+    },
+    {
+      "id": 19,
+      "name": "غادة منصور",
+      "phone": "0938776655",
+      "address": "اللاذقية - الصليبة - شارع 8 آذار",
+      "debt": 15,
+      "creditBalance": 0
+    },
+    {
+      "id": 20,
+      "name": "باسل الخطيب",
+      "phone": "0951223388",
+      "address": "دمشق - قدسيا - الضاحية",
+      "debt": 0,
+      "creditBalance": 25
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "قميص رجالي",
+      "icon": "👔",
+      "image": "",
+      "wash": 5,
+      "dry": 3,
+      "iron": 4,
+      "clean": 10,
+      "tailor": 6
+    },
+    {
+      "id": 2,
+      "name": "بنطال قماش / جينز",
+      "icon": "👖",
+      "image": "",
+      "wash": 6,
+      "dry": 3.5,
+      "iron": 4.5,
+      "clean": 11,
+      "tailor": 7.5
+    },
+    {
+      "id": 3,
+      "name": "بدلة رسمية كاملة",
+      "icon": "🧥",
+      "image": "",
+      "wash": 15,
+      "dry": 8,
+      "iron": 12,
+      "clean": 25,
+      "tailor": 14
+    },
+    {
+      "id": 4,
+      "name": "شرشف / غطاء سرير",
+      "icon": "🛏️",
+      "image": "",
+      "wash": 10,
+      "dry": 6,
+      "iron": 7,
+      "clean": 16,
+      "tailor": 8
+    },
+    {
+      "id": 5,
+      "name": "فستان سهرة",
+      "icon": "👗",
+      "image": "",
+      "wash": 14,
+      "dry": 7.5,
+      "iron": 10,
+      "clean": 24,
+      "tailor": 15
+    },
+    {
+      "id": 6,
+      "name": "معطف شتوي ثقيل",
+      "icon": "🧥",
+      "image": "",
+      "wash": 16,
+      "dry": 9,
+      "iron": 11,
+      "clean": 28,
+      "tailor": 13
+    },
+    {
+      "id": 7,
+      "name": "بطانية مزدوجة",
+      "icon": "🛏️",
+      "image": "",
+      "wash": 18,
+      "dry": 10,
+      "iron": 8,
+      "clean": 26,
+      "tailor": 9
+    },
+    {
+      "id": 8,
+      "name": "ستارة صالون كبيرة",
+      "icon": "🧵",
+      "image": "",
+      "wash": 12,
+      "dry": 7,
+      "iron": 9,
+      "clean": 20,
+      "tailor": 11
+    },
+    {
+      "id": 9,
+      "name": "روب طبي / معطف عمل",
+      "icon": "🥼",
+      "image": "",
+      "wash": 7,
+      "dry": 4,
+      "iron": 5,
+      "clean": 12,
+      "tailor": 6.5
+    },
+    {
+      "id": 10,
+      "name": "شال / كوفية صوف",
+      "icon": "🧣",
+      "image": "",
+      "wash": 4.5,
+      "dry": 2.5,
+      "iron": 3.5,
+      "clean": 9,
+      "tailor": 5
+    },
+    {
+      "id": 11,
+      "name": "لحاف فايبر كبير",
+      "icon": "🛏️",
+      "image": "",
+      "wash": 20,
+      "dry": 12,
+      "iron": 9,
+      "clean": 30,
+      "tailor": 10
+    },
+    {
+      "id": 12,
+      "name": "سجادة متوسطة",
+      "icon": "🥋",
+      "image": "",
+      "wash": 25,
+      "dry": 14,
+      "iron": 6,
+      "clean": 35,
+      "tailor": 12
+    },
+    {
+      "id": 13,
+      "name": "عباية نسائية مطرزة",
+      "icon": "👗",
+      "image": "",
+      "wash": 11,
+      "dry": 6,
+      "iron": 8,
+      "clean": 19,
+      "tailor": 10.5
+    },
+    {
+      "id": 14,
+      "name": "جاكيت جلد أو شمواه",
+      "icon": "🧥",
+      "image": "",
+      "wash": 15,
+      "dry": 8.5,
+      "iron": 9.5,
+      "clean": 29,
+      "tailor": 14
+    },
+    {
+      "id": 15,
+      "name": "طقم مناشف فندقية (4 قطع)",
+      "icon": "🧺",
+      "image": "",
+      "wash": 9,
+      "dry": 5,
+      "iron": 4,
+      "clean": 14,
+      "tailor": 5.5
+    },
+    {
+      "id": 16,
+      "name": "مفرش طاولة استقبال",
+      "icon": "🧵",
+      "image": "",
+      "wash": 8.5,
+      "dry": 4.5,
+      "iron": 6.5,
+      "clean": 15,
+      "tailor": 7
+    }
+  ],
+  "orders": [
+    {
+      "id": "INV-2001",
+      "date": "2022-01-10T09:00:00.000Z",
+      "customerId": 3,
+      "customerName": "سارة الحلبي",
+      "items": [
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 4,
+          "price": 13,
+          "lineTotal": 52
+        },
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 25,
+          "lineTotal": 150
+        },
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 1,
+          "price": 8.5,
+          "lineTotal": 8.5
+        },
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 7,
+          "lineTotal": 7
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 11,
+          "lineTotal": 66
+        }
+      ],
+      "subtotal": 283.5,
+      "discount": 0,
+      "total": 283.5,
+      "creditUsed": 0,
+      "paidCash": 283.5,
+      "cashApplied": 283.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 283.5,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2002",
+      "date": "2022-03-18T11:11:00.000Z",
+      "customerId": 4,
+      "customerName": "محمود النجار",
+      "items": [
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 3,
+          "price": 7,
+          "lineTotal": 21
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 30,
+          "lineTotal": 180
+        },
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 8,
+          "lineTotal": 8
+        },
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 3,
+          "price": 5,
+          "lineTotal": 15
+        }
+      ],
+      "subtotal": 224,
+      "discount": 0,
+      "total": 224,
+      "creditUsed": 0,
+      "paidCash": 224,
+      "cashApplied": 224,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 224,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2003",
+      "date": "2022-06-22T13:22:00.000Z",
+      "customerId": 5,
+      "customerName": "ليلى الشامي",
+      "items": [
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 5,
+          "price": 26,
+          "lineTotal": 130
+        },
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 15,
+          "lineTotal": 90
+        },
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 4,
+          "price": 6,
+          "lineTotal": 24
+        }
+      ],
+      "subtotal": 244,
+      "discount": 0,
+      "total": 244,
+      "creditUsed": 0,
+      "paidCash": 122,
+      "cashApplied": 122,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 122,
+      "remaining": 122,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2004",
+      "date": "2022-09-14T15:33:00.000Z",
+      "customerId": 6,
+      "customerName": "طارق درويش",
+      "items": [
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 35,
+          "lineTotal": 210
+        },
+        {
+          "itemId": 15,
+          "name": "طقم مناشف فندقية (4 قطع)",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 5,
+          "price": 9,
+          "lineTotal": 45
+        },
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 6,
+          "price": 5,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 3,
+          "price": 10,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 3,
+          "price": 8,
+          "lineTotal": 24
+        }
+      ],
+      "subtotal": 339,
+      "discount": 33.9,
+      "total": 305.1,
+      "creditUsed": 0,
+      "paidCash": 305.1,
+      "cashApplied": 305.1,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 305.1,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2005",
+      "date": "2022-11-27T17:44:00.000Z",
+      "customerId": 7,
+      "customerName": "نور الدين المصري",
+      "items": [
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 3,
+          "price": 6,
+          "lineTotal": 18
+        },
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 4,
+          "price": 12,
+          "lineTotal": 48
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 30,
+          "lineTotal": 180
+        },
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 5,
+          "price": 7,
+          "lineTotal": 35
+        }
+      ],
+      "subtotal": 281,
+      "discount": 0,
+      "total": 281,
+      "creditUsed": 0,
+      "paidCash": 281,
+      "cashApplied": 281,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 281,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2006",
+      "date": "2022-12-19T10:55:00.000Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "items": [
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 4,
+          "price": 28,
+          "lineTotal": 112
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 6,
+          "price": 8,
+          "lineTotal": 48
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 4,
+          "price": 12,
+          "lineTotal": 48
+        },
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 2,
+          "price": 25,
+          "lineTotal": 50
+        }
+      ],
+      "subtotal": 258,
+      "discount": 0,
+      "total": 258,
+      "creditUsed": 0,
+      "paidCash": 129,
+      "cashApplied": 129,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 129,
+      "remaining": 129,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2007",
+      "date": "2023-01-15T09:00:00.000Z",
+      "customerId": 9,
+      "customerName": "عيادة الياسمين الطبية",
+      "items": [
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 3,
+          "price": 8.5,
+          "lineTotal": 25.5
+        },
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 6,
+          "price": 4,
+          "lineTotal": 24
+        }
+      ],
+      "subtotal": 49.5,
+      "discount": 0,
+      "total": 49.5,
+      "creditUsed": 0,
+      "paidCash": 49.5,
+      "cashApplied": 49.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 49.5,
+      "remaining": 0,
+      "status": "جاهز للتسليم"
+    },
+    {
+      "id": "INV-2008",
+      "date": "2023-02-14T11:11:00.000Z",
+      "customerId": 10,
+      "customerName": "مكتب هندسة العمارة",
+      "items": [
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 4,
+          "price": 5,
+          "lineTotal": 20
+        },
+        {
+          "itemId": 15,
+          "name": "طقم مناشف فندقية (4 قطع)",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 5,
+          "price": 5,
+          "lineTotal": 25
+        },
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 3,
+          "price": 29,
+          "lineTotal": 87
+        },
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 6,
+          "price": 4.5,
+          "lineTotal": 27
+        }
+      ],
+      "subtotal": 159,
+      "discount": 15.9,
+      "total": 143.1,
+      "creditUsed": 0,
+      "paidCash": 143.1,
+      "cashApplied": 143.1,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 143.1,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2009",
+      "date": "2023-04-22T13:22:00.000Z",
+      "customerId": 11,
+      "customerName": "ريم العبدالله",
+      "items": [
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 1,
+          "price": 7,
+          "lineTotal": 7
+        },
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 3,
+          "price": 5,
+          "lineTotal": 15
+        },
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 4,
+          "price": 15,
+          "lineTotal": 60
+        },
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 2,
+          "price": 15,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 4,
+          "price": 3.5,
+          "lineTotal": 14
+        }
+      ],
+      "subtotal": 126,
+      "discount": 0,
+      "total": 126,
+      "creditUsed": 0,
+      "paidCash": 63,
+      "cashApplied": 63,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 63,
+      "remaining": 63,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2010",
+      "date": "2023-05-11T15:33:00.000Z",
+      "customerId": 12,
+      "customerName": "سامر الحسن",
+      "items": [
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 3,
+          "price": 9,
+          "lineTotal": 27
+        },
+        {
+          "itemId": 15,
+          "name": "طقم مناشف فندقية (4 قطع)",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 3,
+          "price": 5.5,
+          "lineTotal": 16.5
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 8,
+          "lineTotal": 8
+        }
+      ],
+      "subtotal": 51.5,
+      "discount": 0,
+      "total": 51.5,
+      "creditUsed": 0,
+      "paidCash": 51.5,
+      "cashApplied": 51.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 51.5,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2011",
+      "date": "2023-07-09T17:44:00.000Z",
+      "customerId": 13,
+      "customerName": "د. هدى الكردي",
+      "items": [
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 5,
+          "price": 35,
+          "lineTotal": 175
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 5,
+          "price": 6,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 4,
+          "price": 8,
+          "lineTotal": 32
+        },
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 5,
+          "price": 13,
+          "lineTotal": 65
+        }
+      ],
+      "subtotal": 302,
+      "discount": 0,
+      "total": 302,
+      "creditUsed": 0,
+      "paidCash": 302,
+      "cashApplied": 302,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 302,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2012",
+      "date": "2023-08-29T10:55:00.000Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "items": [
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 16,
+          "lineTotal": 96
+        },
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 6,
+          "price": 12,
+          "lineTotal": 72
+        }
+      ],
+      "subtotal": 168,
+      "discount": 16.8,
+      "total": 151.2,
+      "creditUsed": 0,
+      "paidCash": 75.6,
+      "cashApplied": 75.6,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 75.6,
+      "remaining": 75.6,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2013",
+      "date": "2023-10-18T12:06:00.000Z",
+      "customerId": 15,
+      "customerName": "مازن الشيخ",
+      "items": [
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 5,
+          "price": 10,
+          "lineTotal": 50
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 5,
+          "price": 7.5,
+          "lineTotal": 37.5
+        },
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 4,
+          "price": 13,
+          "lineTotal": 52
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 7,
+          "lineTotal": 7
+        }
+      ],
+      "subtotal": 146.5,
+      "discount": 0,
+      "total": 146.5,
+      "creditUsed": 0,
+      "paidCash": 146.5,
+      "cashApplied": 146.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 146.5,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2014",
+      "date": "2023-11-24T14:17:00.000Z",
+      "customerId": 16,
+      "customerName": "ناديا الجندي",
+      "items": [
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 5,
+          "price": 4,
+          "lineTotal": 20
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 10,
+          "lineTotal": 60
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 3,
+          "price": 20,
+          "lineTotal": 60
+        }
+      ],
+      "subtotal": 140,
+      "discount": 0,
+      "total": 140,
+      "creditUsed": 0,
+      "paidCash": 140,
+      "cashApplied": 140,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 140,
+      "remaining": 0,
+      "status": "جاهز للتسليم"
+    },
+    {
+      "id": "INV-2015",
+      "date": "2023-12-27T16:28:00.000Z",
+      "customerId": 17,
+      "customerName": "فراس العلي",
+      "items": [
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 16,
+          "lineTotal": 96
+        },
+        {
+          "itemId": 15,
+          "name": "طقم مناشف فندقية (4 قطع)",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 5,
+          "price": 5,
+          "lineTotal": 25
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 9,
+          "lineTotal": 9
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 4,
+          "price": 4.5,
+          "lineTotal": 18
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 5,
+          "price": 9,
+          "lineTotal": 45
+        }
+      ],
+      "subtotal": 193,
+      "discount": 0,
+      "total": 193,
+      "creditUsed": 0,
+      "paidCash": 96.5,
+      "cashApplied": 96.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 96.5,
+      "remaining": 96.5,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2016",
+      "date": "2024-01-12T09:00:00.000Z",
+      "customerId": 18,
+      "customerName": "مركز النخبة للضيافة",
+      "items": [
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 6,
+          "price": 9,
+          "lineTotal": 54
+        },
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 5,
+          "price": 9,
+          "lineTotal": 45
+        },
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 6,
+          "price": 7.5,
+          "lineTotal": 45
+        }
+      ],
+      "subtotal": 144,
+      "discount": 14.4,
+      "total": 129.6,
+      "creditUsed": 0,
+      "paidCash": 129.6,
+      "cashApplied": 129.6,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 129.6,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2017",
+      "date": "2024-02-20T11:11:00.000Z",
+      "customerId": 19,
+      "customerName": "غادة منصور",
+      "items": [
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 2,
+          "price": 6.5,
+          "lineTotal": 13
+        },
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 6,
+          "price": 10,
+          "lineTotal": 60
+        },
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 5,
+          "price": 28,
+          "lineTotal": 140
+        }
+      ],
+      "subtotal": 213,
+      "discount": 0,
+      "total": 213,
+      "creditUsed": 0,
+      "paidCash": 213,
+      "cashApplied": 213,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 213,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2018",
+      "date": "2024-03-05T13:22:00.000Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "items": [
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 5,
+          "price": 9,
+          "lineTotal": 45
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 10,
+          "lineTotal": 60
+        },
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 2,
+          "price": 3,
+          "lineTotal": 6
+        },
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 2,
+          "price": 14,
+          "lineTotal": 28
+        },
+        {
+          "itemId": 15,
+          "name": "طقم مناشف فندقية (4 قطع)",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 6,
+          "price": 5,
+          "lineTotal": 30
+        }
+      ],
+      "subtotal": 169,
+      "discount": 0,
+      "total": 169,
+      "creditUsed": 0,
+      "paidCash": 84.5,
+      "cashApplied": 84.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 84.5,
+      "remaining": 84.5,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2019",
+      "date": "2024-05-19T15:33:00.000Z",
+      "customerId": 2,
+      "customerName": "أحمد الخوري",
+      "items": [
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 5,
+          "price": 8,
+          "lineTotal": 40
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 4,
+          "price": 10,
+          "lineTotal": 40
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 2,
+          "price": 4.5,
+          "lineTotal": 9
+        },
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 25,
+          "lineTotal": 150
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 20,
+          "lineTotal": 20
+        }
+      ],
+      "subtotal": 259,
+      "discount": 0,
+      "total": 259,
+      "creditUsed": 0,
+      "paidCash": 259,
+      "cashApplied": 259,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 259,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2020",
+      "date": "2024-06-14T17:44:00.000Z",
+      "customerId": 3,
+      "customerName": "سارة الحلبي",
+      "items": [
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 3,
+          "price": 7,
+          "lineTotal": 21
+        },
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 7,
+          "lineTotal": 7
+        },
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 2,
+          "price": 14,
+          "lineTotal": 28
+        },
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 2,
+          "price": 20,
+          "lineTotal": 40
+        },
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 16,
+          "lineTotal": 96
+        }
+      ],
+      "subtotal": 192,
+      "discount": 19.2,
+      "total": 172.8,
+      "creditUsed": 0,
+      "paidCash": 172.8,
+      "cashApplied": 172.8,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 172.8,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2021",
+      "date": "2024-08-14T10:55:00.000Z",
+      "customerId": 4,
+      "customerName": "محمود النجار",
+      "items": [
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 4,
+          "price": 24,
+          "lineTotal": 96
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 4,
+          "price": 18,
+          "lineTotal": 72
+        },
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 5,
+          "price": 11,
+          "lineTotal": 55
+        },
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 3,
+          "price": 8.5,
+          "lineTotal": 25.5
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 1,
+          "price": 8,
+          "lineTotal": 8
+        }
+      ],
+      "subtotal": 256.5,
+      "discount": 0,
+      "total": 256.5,
+      "creditUsed": 0,
+      "paidCash": 128.25,
+      "cashApplied": 128.25,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 128.25,
+      "remaining": 128.25,
+      "status": "جاهز للتسليم"
+    },
+    {
+      "id": "INV-2022",
+      "date": "2024-09-23T12:06:00.000Z",
+      "customerId": 5,
+      "customerName": "ليلى الشامي",
+      "items": [
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 3,
+          "price": 15,
+          "lineTotal": 45
+        },
+        {
+          "itemId": 15,
+          "name": "طقم مناشف فندقية (4 قطع)",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 5,
+          "price": 5,
+          "lineTotal": 25
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 3,
+          "price": 10,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 5,
+          "price": 9,
+          "lineTotal": 45
+        },
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 4,
+          "price": 6,
+          "lineTotal": 24
+        }
+      ],
+      "subtotal": 169,
+      "discount": 0,
+      "total": 169,
+      "creditUsed": 0,
+      "paidCash": 169,
+      "cashApplied": 169,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 169,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2023",
+      "date": "2024-11-03T14:17:00.000Z",
+      "customerId": 6,
+      "customerName": "طارق درويش",
+      "items": [
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 2,
+          "price": 8.5,
+          "lineTotal": 17
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 20,
+          "lineTotal": 20
+        },
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 4,
+          "price": 14,
+          "lineTotal": 56
+        },
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 3,
+          "price": 9,
+          "lineTotal": 27
+        }
+      ],
+      "subtotal": 120,
+      "discount": 0,
+      "total": 120,
+      "creditUsed": 0,
+      "paidCash": 120,
+      "cashApplied": 120,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 120,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2024",
+      "date": "2024-12-29T16:28:00.000Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "items": [
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 4,
+          "price": 6,
+          "lineTotal": 24
+        },
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 4,
+          "price": 12,
+          "lineTotal": 48
+        }
+      ],
+      "subtotal": 72,
+      "discount": 7.2,
+      "total": 64.8,
+      "creditUsed": 0,
+      "paidCash": 32.4,
+      "cashApplied": 32.4,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 32.4,
+      "remaining": 32.4,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2025",
+      "date": "2025-01-09T09:00:00.000Z",
+      "customerId": 8,
+      "customerName": "فندق الشام للأعمال",
+      "items": [
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 2,
+          "price": 12,
+          "lineTotal": 24
+        },
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 5,
+          "price": 4,
+          "lineTotal": 20
+        }
+      ],
+      "subtotal": 44,
+      "discount": 0,
+      "total": 44,
+      "creditUsed": 0,
+      "paidCash": 44,
+      "cashApplied": 44,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 44,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2026",
+      "date": "2025-02-08T11:11:00.000Z",
+      "customerId": 9,
+      "customerName": "عيادة الياسمين الطبية",
+      "items": [
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 2,
+          "price": 3.5,
+          "lineTotal": 7
+        },
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 11,
+          "lineTotal": 11
+        },
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 2,
+          "price": 15,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 5,
+          "price": 11,
+          "lineTotal": 55
+        }
+      ],
+      "subtotal": 103,
+      "discount": 0,
+      "total": 103,
+      "creditUsed": 0,
+      "paidCash": 103,
+      "cashApplied": 103,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 103,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2027",
+      "date": "2025-04-16T13:22:00.000Z",
+      "customerId": 10,
+      "customerName": "مكتب هندسة العمارة",
+      "items": [
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 2,
+          "price": 8,
+          "lineTotal": 16
+        },
+        {
+          "itemId": 15,
+          "name": "طقم مناشف فندقية (4 قطع)",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 3,
+          "price": 5.5,
+          "lineTotal": 16.5
+        }
+      ],
+      "subtotal": 32.5,
+      "discount": 0,
+      "total": 32.5,
+      "creditUsed": 0,
+      "paidCash": 16.25,
+      "cashApplied": 16.25,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 16.25,
+      "remaining": 16.25,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2028",
+      "date": "2025-05-28T15:33:00.000Z",
+      "customerId": 11,
+      "customerName": "ريم العبدالله",
+      "items": [
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 2,
+          "price": 14,
+          "lineTotal": 28
+        },
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 3,
+          "price": 15,
+          "lineTotal": 45
+        },
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 2,
+          "price": 9.5,
+          "lineTotal": 19
+        }
+      ],
+      "subtotal": 92,
+      "discount": 9.2,
+      "total": 82.8,
+      "creditUsed": 0,
+      "paidCash": 82.8,
+      "cashApplied": 82.8,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 82.8,
+      "remaining": 0,
+      "status": "جاهز للتسليم"
+    },
+    {
+      "id": "INV-2029",
+      "date": "2025-06-25T17:44:00.000Z",
+      "customerId": 12,
+      "customerName": "سامر الحسن",
+      "items": [
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 4,
+          "price": 7.5,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 4,
+          "price": 24,
+          "lineTotal": 96
+        }
+      ],
+      "subtotal": 126,
+      "discount": 0,
+      "total": 126,
+      "creditUsed": 0,
+      "paidCash": 126,
+      "cashApplied": 126,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 126,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2030",
+      "date": "2025-08-30T10:55:00.000Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "items": [
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 1,
+          "price": 3,
+          "lineTotal": 3
+        },
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 4,
+          "price": 15,
+          "lineTotal": 60
+        }
+      ],
+      "subtotal": 63,
+      "discount": 0,
+      "total": 63,
+      "creditUsed": 0,
+      "paidCash": 31.5,
+      "cashApplied": 31.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 31.5,
+      "remaining": 31.5,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2031",
+      "date": "2025-10-11T12:06:00.000Z",
+      "customerId": 14,
+      "customerName": "شركة الأفق التجارية",
+      "items": [
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 3,
+          "price": 24,
+          "lineTotal": 72
+        },
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 5,
+          "price": 9,
+          "lineTotal": 45
+        },
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 2,
+          "price": 4,
+          "lineTotal": 8
+        }
+      ],
+      "subtotal": 125,
+      "discount": 0,
+      "total": 125,
+      "creditUsed": 0,
+      "paidCash": 125,
+      "cashApplied": 125,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 125,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2032",
+      "date": "2025-11-19T14:17:00.000Z",
+      "customerId": 15,
+      "customerName": "مازن الشيخ",
+      "items": [
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 3,
+          "price": 7,
+          "lineTotal": 21
+        },
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 1,
+          "price": 5,
+          "lineTotal": 5
+        },
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 5,
+          "price": 8,
+          "lineTotal": 40
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 6,
+          "price": 3.5,
+          "lineTotal": 21
+        }
+      ],
+      "subtotal": 87,
+      "discount": 8.7,
+      "total": 78.3,
+      "creditUsed": 0,
+      "paidCash": 78.3,
+      "cashApplied": 78.3,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 78.3,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2033",
+      "date": "2025-12-21T16:28:00.000Z",
+      "customerId": 16,
+      "customerName": "ناديا الجندي",
+      "items": [
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 11,
+          "lineTotal": 11
+        },
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 1,
+          "price": 8.5,
+          "lineTotal": 8.5
+        },
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 1,
+          "price": 2.5,
+          "lineTotal": 2.5
+        },
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 24,
+          "lineTotal": 144
+        }
+      ],
+      "subtotal": 166,
+      "discount": 0,
+      "total": 166,
+      "creditUsed": 0,
+      "paidCash": 83,
+      "cashApplied": 83,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 83,
+      "remaining": 83,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2034",
+      "date": "2026-01-17T09:00:00.000Z",
+      "customerId": 17,
+      "customerName": "فراس العلي",
+      "items": [
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 4,
+          "price": 9,
+          "lineTotal": 36
+        },
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 2,
+          "price": 7,
+          "lineTotal": 14
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 4,
+          "price": 10,
+          "lineTotal": 40
+        },
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 5,
+          "price": 7,
+          "lineTotal": 35
+        }
+      ],
+      "subtotal": 125,
+      "discount": 0,
+      "total": 125,
+      "creditUsed": 0,
+      "paidCash": 125,
+      "cashApplied": 125,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 125,
+      "remaining": 0,
+      "status": "جاهز للتسليم"
+    },
+    {
+      "id": "INV-2035",
+      "date": "2026-02-11T11:11:00.000Z",
+      "customerId": 18,
+      "customerName": "مركز النخبة للضيافة",
+      "items": [
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 1,
+          "price": 10.5,
+          "lineTotal": 10.5
+        },
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 4,
+          "price": 9.5,
+          "lineTotal": 38
+        },
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 2,
+          "price": 11,
+          "lineTotal": 22
+        }
+      ],
+      "subtotal": 70.5,
+      "discount": 0,
+      "total": 70.5,
+      "creditUsed": 0,
+      "paidCash": 70.5,
+      "cashApplied": 70.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 70.5,
+      "remaining": 0,
+      "status": "قيد التنفيذ"
+    },
+    {
+      "id": "INV-2036",
+      "date": "2026-03-24T13:22:00.000Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "items": [
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 4,
+          "price": 11,
+          "lineTotal": 44
+        },
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 6,
+          "price": 5,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 11,
+          "lineTotal": 11
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 1,
+          "price": 6,
+          "lineTotal": 6
+        },
+        {
+          "itemId": 16,
+          "name": "مفرش طاولة استقبال",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 3,
+          "price": 8.5,
+          "lineTotal": 25.5
+        }
+      ],
+      "subtotal": 116.5,
+      "discount": 11.65,
+      "total": 104.85,
+      "creditUsed": 0,
+      "paidCash": 52.42,
+      "cashApplied": 52.42,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 52.42,
+      "remaining": 52.43,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2037",
+      "date": "2026-04-19T15:33:00.000Z",
+      "customerId": 20,
+      "customerName": "باسل الخطيب",
+      "items": [
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 3,
+          "price": 9,
+          "lineTotal": 27
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 6,
+          "price": 9,
+          "lineTotal": 54
+        },
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 2,
+          "price": 3,
+          "lineTotal": 6
+        },
+        {
+          "itemId": 14,
+          "name": "جاكيت جلد أو شمواه",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 2,
+          "price": 14,
+          "lineTotal": 28
+        }
+      ],
+      "subtotal": 115,
+      "discount": 0,
+      "total": 115,
+      "creditUsed": 0,
+      "paidCash": 115,
+      "cashApplied": 115,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 115,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2038",
+      "date": "2026-05-14T17:44:00.000Z",
+      "customerId": 2,
+      "customerName": "أحمد الخوري",
+      "items": [
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 1,
+          "price": 13,
+          "lineTotal": 13
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 7,
+          "lineTotal": 7
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 4,
+          "price": 9,
+          "lineTotal": 36
+        }
+      ],
+      "subtotal": 56,
+      "discount": 0,
+      "total": 56,
+      "creditUsed": 0,
+      "paidCash": 56,
+      "cashApplied": 56,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 56,
+      "remaining": 0,
+      "status": "جاهز للتسليم"
+    },
+    {
+      "id": "INV-2039",
+      "date": "2026-06-30T10:55:00.000Z",
+      "customerId": 3,
+      "customerName": "سارة الحلبي",
+      "items": [
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 1,
+          "price": 25,
+          "lineTotal": 25
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 4,
+          "price": 10,
+          "lineTotal": 40
+        },
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 2,
+          "price": 6,
+          "lineTotal": 12
+        },
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 3,
+          "price": 9,
+          "lineTotal": 27
+        },
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 3,
+          "price": 19,
+          "lineTotal": 57
+        }
+      ],
+      "subtotal": 161,
+      "discount": 0,
+      "total": 161,
+      "creditUsed": 0,
+      "paidCash": 80.5,
+      "cashApplied": 80.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 80.5,
+      "remaining": 80.5,
+      "status": "قيد التنفيذ"
+    },
+    {
+      "id": "INV-2040",
+      "date": "2026-07-28T12:06:00.000Z",
+      "customerId": 4,
+      "customerName": "محمود النجار",
+      "items": [
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 1,
+          "price": 6,
+          "lineTotal": 6
+        },
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 5,
+          "price": 7,
+          "lineTotal": 35
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 4,
+          "price": 16,
+          "lineTotal": 64
+        },
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 4,
+          "price": 3.5,
+          "lineTotal": 14
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 6,
+          "price": 26,
+          "lineTotal": 156
+        }
+      ],
+      "subtotal": 275,
+      "discount": 27.5,
+      "total": 247.5,
+      "creditUsed": 0,
+      "paidCash": 247.5,
+      "cashApplied": 247.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 247.5,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2041",
+      "date": "2026-08-15T14:17:00.000Z",
+      "customerId": 5,
+      "customerName": "ليلى الشامي",
+      "items": [
+        {
+          "itemId": 12,
+          "name": "سجادة متوسطة",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 5,
+          "price": 14,
+          "lineTotal": 70
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 1,
+          "price": 30,
+          "lineTotal": 30
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 18,
+          "lineTotal": 108
+        }
+      ],
+      "subtotal": 208,
+      "discount": 0,
+      "total": 208,
+      "creditUsed": 0,
+      "paidCash": 208,
+      "cashApplied": 208,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 208,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2042",
+      "date": "2026-09-09T16:28:00.000Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "items": [
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "tailor",
+          "serviceLabel": "تعديل وخياطة",
+          "qty": 2,
+          "price": 8,
+          "lineTotal": 16
+        },
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 12,
+          "lineTotal": 72
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 1,
+          "price": 3.5,
+          "lineTotal": 3.5
+        },
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 1,
+          "price": 9,
+          "lineTotal": 9
+        }
+      ],
+      "subtotal": 100.5,
+      "discount": 0,
+      "total": 100.5,
+      "creditUsed": 0,
+      "paidCash": 50.25,
+      "cashApplied": 50.25,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 50.25,
+      "remaining": 50.25,
+      "status": "جاهز للتسليم"
+    },
+    {
+      "id": "INV-2043",
+      "date": "2026-10-29T09:39:00.000Z",
+      "customerId": 7,
+      "customerName": "نور الدين المصري",
+      "items": [
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 5,
+          "price": 3.5,
+          "lineTotal": 17.5
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 3,
+          "price": 20,
+          "lineTotal": 60
+        },
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 5,
+          "price": 11,
+          "lineTotal": 55
+        },
+        {
+          "itemId": 15,
+          "name": "طقم مناشف فندقية (4 قطع)",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 1,
+          "price": 14,
+          "lineTotal": 14
+        }
+      ],
+      "subtotal": 146.5,
+      "discount": 0,
+      "total": 146.5,
+      "creditUsed": 0,
+      "paidCash": 146.5,
+      "cashApplied": 146.5,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 146.5,
+      "remaining": 0,
+      "status": "قيد التنفيذ"
+    },
+    {
+      "id": "INV-2044",
+      "date": "2026-11-08T11:50:00.000Z",
+      "customerId": 8,
+      "customerName": "فندق الشام للأعمال",
+      "items": [
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 15,
+          "lineTotal": 90
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 3,
+          "price": 18,
+          "lineTotal": 54
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 10,
+          "lineTotal": 60
+        },
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 4,
+          "price": 12,
+          "lineTotal": 48
+        }
+      ],
+      "subtotal": 252,
+      "discount": 25.2,
+      "total": 226.8,
+      "creditUsed": 0,
+      "paidCash": 226.8,
+      "cashApplied": 226.8,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 226.8,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-2045",
+      "date": "2026-11-22T13:01:00.000Z",
+      "customerId": 9,
+      "customerName": "عيادة الياسمين الطبية",
+      "items": [
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "clean",
+          "serviceLabel": "دراي كلين",
+          "qty": 3,
+          "price": 12,
+          "lineTotal": 36
+        },
+        {
+          "itemId": 8,
+          "name": "ستارة صالون كبيرة",
+          "serviceKey": "dry",
+          "serviceLabel": "تنشيف",
+          "qty": 6,
+          "price": 7,
+          "lineTotal": 42
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 6,
+          "price": 6,
+          "lineTotal": 36
+        },
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 6,
+          "price": 10,
+          "lineTotal": 60
+        }
+      ],
+      "subtotal": 174,
+      "discount": 0,
+      "total": 174,
+      "creditUsed": 0,
+      "paidCash": 87,
+      "cashApplied": 87,
+      "surplusFuture": 0,
+      "debtOffsetFromCredit": 0,
+      "paid": 87,
+      "remaining": 87,
+      "status": "مُسلّم"
+    }
+  ],
+  "cashbox": [
+    {
+      "id": 1,
+      "date": "2022-01-03T08:00:00.000Z",
+      "type": "income",
+      "category": "رصيد افتتاحي",
+      "desc": "رصيد افتتاحي لصندوق المصبغة (2022)",
+      "amount": 650
+    },
+    {
+      "id": 2,
+      "date": "2022-01-10T09:00:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2001 - سارة الحلبي",
+      "amount": 283.5
+    },
+    {
+      "id": 3,
+      "date": "2022-03-18T11:11:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2002 - محمود النجار",
+      "amount": 224
+    },
+    {
+      "id": 4,
+      "date": "2022-03-18T11:11:00.000Z",
+      "type": "expense",
+      "category": "مساحيق ومواد تنظيف",
+      "desc": "شراء مساحيق غسيل ومذيبات دراي كلين (2022)",
+      "amount": 28.2
+    },
+    {
+      "id": 5,
+      "date": "2022-06-22T13:22:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2003 - ليلى الشامي",
+      "amount": 122
+    },
+    {
+      "id": 6,
+      "date": "2022-09-14T15:33:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2004 - طارق درويش",
+      "amount": 305.1
+    },
+    {
+      "id": 7,
+      "date": "2022-09-14T15:33:00.000Z",
+      "type": "expense",
+      "category": "رواتب وأجور",
+      "desc": "دفعة رواتب كادر الغسيل والكوي (2022)",
+      "amount": 37.59
+    },
+    {
+      "id": 8,
+      "date": "2022-11-27T17:44:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2005 - نور الدين المصري",
+      "amount": 281
+    },
+    {
+      "id": 9,
+      "date": "2022-12-19T10:55:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2006 - زبون نقدي عام",
+      "amount": 129
+    },
+    {
+      "id": 10,
+      "date": "2022-12-19T10:55:00.000Z",
+      "type": "expense",
+      "category": "صيانة دورية",
+      "desc": "صيانة فلاتر ومضخات وبخاخات البخار (2022)",
+      "amount": 121.97
+    },
+    {
+      "id": 11,
+      "date": "2023-01-15T09:00:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2007 - عيادة الياسمين الطبية",
+      "amount": 49.5
+    },
+    {
+      "id": 12,
+      "date": "2023-02-14T11:11:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2008 - مكتب هندسة العمارة",
+      "amount": 143.1
+    },
+    {
+      "id": 13,
+      "date": "2023-02-14T11:11:00.000Z",
+      "type": "expense",
+      "category": "تغليف وأكياس",
+      "desc": "شراء أكياس تغليف وعلّاقات بدلات (2023)",
+      "amount": 97.86
+    },
+    {
+      "id": 14,
+      "date": "2023-04-22T13:22:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2009 - ريم العبدالله",
+      "amount": 63
+    },
+    {
+      "id": 15,
+      "date": "2023-05-11T15:33:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2010 - سامر الحسن",
+      "amount": 51.5
+    },
+    {
+      "id": 16,
+      "date": "2023-05-11T15:33:00.000Z",
+      "type": "expense",
+      "category": "كهرباء ومياه",
+      "desc": "فاتورة كهرباء ومياه المصبغة (2023)",
+      "amount": 125.33
+    },
+    {
+      "id": 17,
+      "date": "2023-07-09T17:44:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2011 - د. هدى الكردي",
+      "amount": 302
+    },
+    {
+      "id": 18,
+      "date": "2023-08-29T10:55:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2012 - زبون نقدي عام",
+      "amount": 75.6
+    },
+    {
+      "id": 19,
+      "date": "2023-08-29T10:55:00.000Z",
+      "type": "expense",
+      "category": "مساحيق ومواد تنظيف",
+      "desc": "شراء مساحيق غسيل ومذيبات دراي كلين (2023)",
+      "amount": 32.32
+    },
+    {
+      "id": 20,
+      "date": "2023-10-18T12:06:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2013 - مازن الشيخ",
+      "amount": 146.5
+    },
+    {
+      "id": 21,
+      "date": "2023-11-24T14:17:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2014 - ناديا الجندي",
+      "amount": 140
+    },
+    {
+      "id": 22,
+      "date": "2023-11-24T14:17:00.000Z",
+      "type": "expense",
+      "category": "رواتب وأجور",
+      "desc": "دفعة رواتب كادر الغسيل والكوي (2023)",
+      "amount": 138.4
+    },
+    {
+      "id": 23,
+      "date": "2023-12-27T16:28:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2015 - فراس العلي",
+      "amount": 96.5
+    },
+    {
+      "id": 24,
+      "date": "2024-01-12T09:00:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2016 - مركز النخبة للضيافة",
+      "amount": 129.6
+    },
+    {
+      "id": 25,
+      "date": "2024-01-12T09:00:00.000Z",
+      "type": "expense",
+      "category": "صيانة دورية",
+      "desc": "صيانة فلاتر ومضخات وبخاخات البخار (2024)",
+      "amount": 54.51
+    },
+    {
+      "id": 26,
+      "date": "2024-02-20T11:11:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2017 - غادة منصور",
+      "amount": 213
+    },
+    {
+      "id": 27,
+      "date": "2024-03-05T13:22:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2018 - زبون نقدي عام",
+      "amount": 84.5
+    },
+    {
+      "id": 28,
+      "date": "2024-03-05T13:22:00.000Z",
+      "type": "expense",
+      "category": "تغليف وأكياس",
+      "desc": "شراء أكياس تغليف وعلّاقات بدلات (2024)",
+      "amount": 108.19
+    },
+    {
+      "id": 29,
+      "date": "2024-05-19T15:33:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2019 - أحمد الخوري",
+      "amount": 259
+    },
+    {
+      "id": 30,
+      "date": "2024-06-14T17:44:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2020 - سارة الحلبي",
+      "amount": 172.8
+    },
+    {
+      "id": 31,
+      "date": "2024-06-14T17:44:00.000Z",
+      "type": "expense",
+      "category": "كهرباء ومياه",
+      "desc": "فاتورة كهرباء ومياه المصبغة (2024)",
+      "amount": 111.65
+    },
+    {
+      "id": 32,
+      "date": "2024-08-14T10:55:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2021 - محمود النجار",
+      "amount": 128.25
+    },
+    {
+      "id": 33,
+      "date": "2024-09-23T12:06:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2022 - ليلى الشامي",
+      "amount": 169
+    },
+    {
+      "id": 34,
+      "date": "2024-09-23T12:06:00.000Z",
+      "type": "expense",
+      "category": "مساحيق ومواد تنظيف",
+      "desc": "شراء مساحيق غسيل ومذيبات دراي كلين (2024)",
+      "amount": 104.55
+    },
+    {
+      "id": 35,
+      "date": "2024-11-03T14:17:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2023 - طارق درويش",
+      "amount": 120
+    },
+    {
+      "id": 36,
+      "date": "2024-12-29T16:28:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2024 - زبون نقدي عام",
+      "amount": 32.4
+    },
+    {
+      "id": 37,
+      "date": "2024-12-29T16:28:00.000Z",
+      "type": "expense",
+      "category": "رواتب وأجور",
+      "desc": "دفعة رواتب كادر الغسيل والكوي (2024)",
+      "amount": 34.95
+    },
+    {
+      "id": 38,
+      "date": "2025-01-09T09:00:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2025 - فندق الشام للأعمال",
+      "amount": 44
+    },
+    {
+      "id": 39,
+      "date": "2025-02-08T11:11:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2026 - عيادة الياسمين الطبية",
+      "amount": 103
+    },
+    {
+      "id": 40,
+      "date": "2025-02-08T11:11:00.000Z",
+      "type": "expense",
+      "category": "صيانة دورية",
+      "desc": "صيانة فلاتر ومضخات وبخاخات البخار (2025)",
+      "amount": 139.89
+    },
+    {
+      "id": 41,
+      "date": "2025-04-16T13:22:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2027 - مكتب هندسة العمارة",
+      "amount": 16.25
+    },
+    {
+      "id": 42,
+      "date": "2025-05-28T15:33:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2028 - ريم العبدالله",
+      "amount": 82.8
+    },
+    {
+      "id": 43,
+      "date": "2025-05-28T15:33:00.000Z",
+      "type": "expense",
+      "category": "تغليف وأكياس",
+      "desc": "شراء أكياس تغليف وعلّاقات بدلات (2025)",
+      "amount": 135.75
+    },
+    {
+      "id": 44,
+      "date": "2025-06-25T17:44:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2029 - سامر الحسن",
+      "amount": 126
+    },
+    {
+      "id": 45,
+      "date": "2025-08-30T10:55:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2030 - زبون نقدي عام",
+      "amount": 31.5
+    },
+    {
+      "id": 46,
+      "date": "2025-08-30T10:55:00.000Z",
+      "type": "expense",
+      "category": "كهرباء ومياه",
+      "desc": "فاتورة كهرباء ومياه المصبغة (2025)",
+      "amount": 25.47
+    },
+    {
+      "id": 47,
+      "date": "2025-10-11T12:06:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2031 - شركة الأفق التجارية",
+      "amount": 125
+    },
+    {
+      "id": 48,
+      "date": "2025-11-19T14:17:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2032 - مازن الشيخ",
+      "amount": 78.3
+    },
+    {
+      "id": 49,
+      "date": "2025-11-19T14:17:00.000Z",
+      "type": "expense",
+      "category": "مساحيق ومواد تنظيف",
+      "desc": "شراء مساحيق غسيل ومذيبات دراي كلين (2025)",
+      "amount": 93.89
+    },
+    {
+      "id": 50,
+      "date": "2025-12-21T16:28:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2033 - ناديا الجندي",
+      "amount": 83
+    },
+    {
+      "id": 51,
+      "date": "2026-01-17T09:00:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2034 - فراس العلي",
+      "amount": 125
+    },
+    {
+      "id": 52,
+      "date": "2026-01-17T09:00:00.000Z",
+      "type": "expense",
+      "category": "رواتب وأجور",
+      "desc": "دفعة رواتب كادر الغسيل والكوي (2026)",
+      "amount": 57.34
+    },
+    {
+      "id": 53,
+      "date": "2026-02-11T11:11:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2035 - مركز النخبة للضيافة",
+      "amount": 70.5
+    },
+    {
+      "id": 54,
+      "date": "2026-03-24T13:22:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2036 - زبون نقدي عام",
+      "amount": 52.42
+    },
+    {
+      "id": 55,
+      "date": "2026-03-24T13:22:00.000Z",
+      "type": "expense",
+      "category": "صيانة دورية",
+      "desc": "صيانة فلاتر ومضخات وبخاخات البخار (2026)",
+      "amount": 131.24
+    },
+    {
+      "id": 56,
+      "date": "2026-04-19T15:33:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2037 - باسل الخطيب",
+      "amount": 115
+    },
+    {
+      "id": 57,
+      "date": "2026-05-14T17:44:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2038 - أحمد الخوري",
+      "amount": 56
+    },
+    {
+      "id": 58,
+      "date": "2026-05-14T17:44:00.000Z",
+      "type": "expense",
+      "category": "تغليف وأكياس",
+      "desc": "شراء أكياس تغليف وعلّاقات بدلات (2026)",
+      "amount": 33.98
+    },
+    {
+      "id": 59,
+      "date": "2026-06-30T10:55:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2039 - سارة الحلبي",
+      "amount": 80.5
+    },
+    {
+      "id": 60,
+      "date": "2026-07-28T12:06:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2040 - محمود النجار",
+      "amount": 247.5
+    },
+    {
+      "id": 61,
+      "date": "2026-07-28T12:06:00.000Z",
+      "type": "expense",
+      "category": "كهرباء ومياه",
+      "desc": "فاتورة كهرباء ومياه المصبغة (2026)",
+      "amount": 23.45
+    },
+    {
+      "id": 62,
+      "date": "2026-08-15T14:17:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2041 - ليلى الشامي",
+      "amount": 208
+    },
+    {
+      "id": 63,
+      "date": "2026-09-09T16:28:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2042 - زبون نقدي عام",
+      "amount": 50.25
+    },
+    {
+      "id": 64,
+      "date": "2026-09-09T16:28:00.000Z",
+      "type": "expense",
+      "category": "مساحيق ومواد تنظيف",
+      "desc": "شراء مساحيق غسيل ومذيبات دراي كلين (2026)",
+      "amount": 108.96
+    },
+    {
+      "id": 65,
+      "date": "2026-10-29T09:39:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2043 - نور الدين المصري",
+      "amount": 146.5
+    },
+    {
+      "id": 66,
+      "date": "2026-11-08T11:50:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2044 - فندق الشام للأعمال",
+      "amount": 226.8
+    },
+    {
+      "id": 67,
+      "date": "2026-11-08T11:50:00.000Z",
+      "type": "expense",
+      "category": "رواتب وأجور",
+      "desc": "دفعة رواتب كادر الغسيل والكوي (2026)",
+      "amount": 64.23
+    },
+    {
+      "id": 68,
+      "date": "2026-11-22T13:01:00.000Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-2045 - عيادة الياسمين الطبية",
+      "amount": 87
+    }
+  ],
+  "couriers": [
+    {
+      "id": 1,
+      "name": "استلام / تسليم مباشر في المركز",
+      "phone": "—",
+      "vehicle": "داخلي",
+      "commissionPct": 0
+    },
+    {
+      "id": 2,
+      "name": "سيارة الوسيط 1 - أبو رامي",
+      "phone": "0933551122",
+      "vehicle": "فان توصيل (1)",
+      "commissionPct": 10
+    },
+    {
+      "id": 3,
+      "name": "سيارة الوسيط 2 - سامر",
+      "phone": "0944778899",
+      "vehicle": "بيك أب سجاد (2)",
+      "commissionPct": 10
+    }
+  ],
+  "assets": [
+    {
+      "id": 1,
+      "name": "غسالة صناعية 25 كغ",
+      "category": "غسالات",
+      "location": "صالة الغسيل الرئيسية",
+      "lifeYears": 8,
+      "cost": 2600,
+      "nextMaint": "2026-12-10",
+      "status": "جاهز"
+    },
+    {
+      "id": 2,
+      "name": "نشّافة حرارية عالية السعة",
+      "category": "نشّافات",
+      "location": "صالة التنشيف",
+      "lifeYears": 7,
+      "cost": 1950,
+      "nextMaint": "2026-11-28",
+      "status": "جاهز"
+    },
+    {
+      "id": 3,
+      "name": "مكبس بخار احترافي للبدلات",
+      "category": "مكابس كوي",
+      "location": "قسم الكوي والتشطيب",
+      "lifeYears": 6,
+      "cost": 1450,
+      "nextMaint": "2026-12-20",
+      "status": "جاهز"
+    },
+    {
+      "id": 4,
+      "name": "ماكينة دراي كلين مغلقة",
+      "category": "دراي كلين",
+      "location": "غرفة الدراي كلين",
+      "lifeYears": 10,
+      "cost": 4200,
+      "nextMaint": "2026-11-18",
+      "status": "قيد الصيانة"
+    },
+    {
+      "id": 5,
+      "name": "ماكينة خياطة وتعديل صناعية",
+      "category": "خياطة وتعديل",
+      "location": "ركن التعديل والخياطة",
+      "lifeYears": 9,
+      "cost": 680,
+      "nextMaint": "2027-02-15",
+      "status": "جاهز"
+    },
+    {
+      "id": 6,
+      "name": "مولد كهرباء احتياطي 15 ك.ف.أ",
+      "category": "طاقة ومولدات",
+      "location": "الملحق الخلفي",
+      "lifeYears": 8,
+      "cost": 2100,
+      "nextMaint": "2026-11-15",
+      "status": "معطل"
+    },
+    {
+      "id": 7,
+      "name": "غلاية بخار مركزية (بويلر)",
+      "category": "تدفئة وبخار",
+      "location": "غرفة المحركات",
+      "lifeYears": 10,
+      "cost": 3100,
+      "nextMaint": "2026-12-05",
+      "status": "جاهز"
+    },
+    {
+      "id": 8,
+      "name": "طاولة طي وتصنيف فولاذية",
+      "category": "تجهيزات صالة",
+      "location": "صالة الاستقبال والتسليم",
+      "lifeYears": 12,
+      "cost": 540,
+      "nextMaint": "2027-04-01",
+      "status": "جاهز"
+    },
+    {
+      "id": 9,
+      "name": "نظام تنقية وفلترة مياه الغسيل",
+      "category": "معالجة مياه",
+      "location": "غرفة المضخات",
+      "lifeYears": 7,
+      "cost": 1150,
+      "nextMaint": "2026-11-25",
+      "status": "قيد الصيانة"
+    },
+    {
+      "id": 10,
+      "name": "مكواة بخار يدوية مزدوجة",
+      "category": "مكابس كوي",
+      "location": "قسم الكوي والتشطيب",
+      "lifeYears": 5,
+      "cost": 420,
+      "nextMaint": "2027-01-10",
+      "status": "جاهز"
+    }
+  ],
+  "laundryInfo": {
+    "name": "إدارة المصبغة",
+    "slogan": "غسيل • تنشيف • كوي • دراي كلين • تعديل وخياطة",
+    "phone": "",
+    "phone2": "",
+    "city": "",
+    "address": "",
+    "hours": "",
+    "currency": "",
+    "taxNo": "",
+    "icon": "🧺",
+    "receiptNote": ""
+  }
+}
