@@ -2077,95 +2077,122 @@ async function updateJsonFile(newDataObject) {
       window._syncPulseTimer = setTimeout(() => pill.classList.remove('sync-saved'), 900);
     }
 
-    function enforceDiskFileRequired(notify = true) {
-      if (diskFileHandle) {
-        closeModal('requireDiskFileModal');
-        return true;
-      }
-      openModal('requireDiskFileModal');
-      if (notify) {
-        showToast('يجب ربط ملف على القرص أولاً قبل استخدام أو حفظ البيانات', 'error');
-      }
-      return false;
-    }
+// --- إعدادات الربط التلقائي مع GitHub ---
+const GH_OWNER = "saliem-it";
+const GH_REPO = "Laundry";
+const GH_FILE_PATH = "data/laundry_data_1250_customers.json";
+const GH_TOKEN = "ضع_هنا_التوكن_الجديد_الخاص_بك"; // ⚠️ تأكد من وضع توكن جديد هنا
+const GH_API_URL = `https://github.com{GH_OWNER}/${GH_REPO}/contents/${GH_FILE_PATH}`;
 
-    async function createAndLinkDiskFile() {
-      if (!window.showSaveFilePicker) {
-        showToast('المتصفح لا يدعم إنشاء وربط ملف القرص مباشرة؛ استخدم متصفح Chrome أو Edge', 'error');
-        return;
-      }
-      try {
-        const handle = await window.showSaveFilePicker({
-          suggestedName: 'laundry_data.json',
-          types: [{ description: 'JSON Data File', accept: { 'application/json': ['.json'] } }]
+let githubConnected = false;
+let currentGithubSha = "";
+
+// 1. إلغاء نافذة القرص الإجبارية والسماح بالعمل السحابي
+function enforceDiskFileRequired(notify = false) {
+    closeModal('requireDiskFileModal');
+    return true;
+}
+
+// 2. جلب البيانات من GitHub عند فتح الصفحة
+async function loadFromGitHub() {
+    try {
+        updateSyncStatusBadge('local', 'جاري التحميل من GitHub...');
+        const response = await fetch(GH_API_URL + `?t=${Date.now()}`, {
+            headers: {
+                "Authorization": `Bearer ${GH_TOKEN}`,
+                "Accept": "application/vnd.github.v3+json"
+            }
         });
-        diskFileHandle = handle;
-        const file = await handle.getFile();
-        currentDataFileName = file.name;
-        currentDataFilePath = `${file.name} (مرتبط مباشرة على القرص)`;
+        if (!response.ok) throw new Error('فشل الاتصال بـ GitHub');
+
+        const data = await response.json();
+        currentGithubSha = data.sha;
+        const jsonString = decodeURIComponent(escape(atob(data.content.replace(/\n/g, ''))));
+        const parsed = JSON.parse(jsonString);
+
+        githubConnected = true;
+        diskFileHandle = true; // لإيهام النظام أن الملف الخارجي متصل
+        currentDataFileName = "laundry_data_1250_customers.json";
+        currentDataFilePath = "GitHub Cloud (data/laundry_data_1250_customers.json)";
+
         markExternalDataActive();
-        await writeDiskFile();
-        updateDataBadge(`مرتبط بالملف: ${file.name}`, true);
-        updateSyncStatusBadge('disk');
         closeModal('requireDiskFileModal');
-        refreshAllViews();
-        showToast(`تم إنشاء وربط الملف ${file.name} على القرص`, 'success');
-      } catch (err) {
-        if (err && err.name !== 'AbortError') {
-          showToast('تعذر إنشاء وربط الملف على القرص', 'error');
+
+        if (typeof applyLoadedDataset === 'function') {
+            applyLoadedDataset(parsed, 'مرتبط سحابياً: GitHub');
         }
-      }
+        updateSyncStatusBadge('disk', 'متصل بـ GitHub');
+        showToast('تم تحميل البيانات من GitHub بنجاح', 'success');
+    } catch (err) {
+        console.error('GitHub Load Error:', err);
+        updateSyncStatusBadge('local', 'وضع المتصفح المحلي');
+        showToast('تعذر الجلب من GitHub، يتم العمل على نسخة المتصفح', 'error');
     }
+}
 
-    function persistState() {
-      if (!diskFileHandle) {
-        updateSyncStatusBadge('local', 'غير مرتبط بملف قرص');
-        enforceDiskFileRequired(false);
-        return false;
-      }
-      writeDiskFile().then(() => {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-        } catch (_) {}
-        updateSyncStatusBadge('disk');
-      }).catch((err) => {
-        console.error('Disk write error:', err);
-        updateSyncStatusBadge('local', 'خطأ بالقرص');
-        showToast('تعذر الكتابة المباشرة على ملف القرص', 'error');
-      });
-      return true;
-    }
+// 3. الحفظ التلقائي إلى GitHub عند أي تعديل في النظام
+function persistState() {
+    // حفظ نسخة احتياطية فورية في المتصفح أولاً
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (_) { }
 
-    async function linkDiskFile() {
-      if (!window.showOpenFilePicker) {
-        showToast('المتصفح لا يدعم الربط المباشر بالقرص، استخدم استيراد/تصدير JSON', 'error');
-        return;
-      }
-      try {
-        const [handle] = await window.showOpenFilePicker({
-          types: [{ description: 'JSON Data File', accept: { 'application/json': ['.json'] } }],
-          multiple: false
+    updateSyncStatusBadge('local', 'جاري الحفظ على GitHub...');
+    writeToGitHub().then(() => {
+        updateSyncStatusBadge('disk', 'محفوظ على GitHub');
+    }).catch((err) => {
+        console.error('GitHub Save Error:', err);
+        updateSyncStatusBadge('local', 'خطأ في الحفظ السحابي');
+        showToast('تم الحفظ محلياً، لكن تعذر الرفع إلى GitHub', 'error');
+    });
+    return true;
+}
+
+async function writeToGitHub() {
+    // التأكد من جلب أحدث SHA قبل الكتابة لتجنب تعارض النسخ
+    if (!currentGithubSha) {
+        const checkRes = await fetch(GH_API_URL + `?t=${Date.now()}`, {
+            headers: { "Authorization": `Bearer ${GH_TOKEN}` }
         });
-        diskFileHandle = handle;
-        const file = await handle.getFile();
-        const text = await file.text();
-        const parsed = JSON.parse(text);
-        currentDataFileName = file.name;
-        currentDataFilePath = file.webkitRelativePath ? `${file.webkitRelativePath}` : `${file.name} (مرتبط مباشرة على القرص)`;
-        markExternalDataActive();
-        closeModal('requireDiskFileModal');
-        applyLoadedDataset(parsed, `مرتبط بالملف: ${file.name}`);
-      } catch (err) {
-        if (err.name !== 'AbortError') showToast('تعذر ربط الملف', 'error');
-      }
+        if (checkRes.ok) {
+            const checkData = await checkRes.json();
+            currentGithubSha = checkData.sha;
+        }
     }
 
-    async function writeDiskFile() {
-      if (!diskFileHandle) return;
-      const writable = await diskFileHandle.createWritable();
-      await writable.write(JSON.stringify(state, null, 2));
-      await writable.close();
+    const updatedJsonString = JSON.stringify(state, null, 2);
+    const encodedContent = btoa(unescape(encodeURIComponent(updatedJsonString)));
+
+    const response = await fetch(GH_API_URL, {
+        method: "PUT",
+        headers: {
+            "Authorization": `Bearer ${GH_TOKEN}`,
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            message: `تحديث بيانات المصبغة (${new Date().toLocaleString('en-GB')})`,
+            content: encodedContent,
+            sha: currentGithubSha
+        })
+    });
+
+    if (!response.ok) throw new Error('فشل التحديث على GitHub');
+    const result = await response.json();
+    if (result.content && result.content.sha) {
+        currentGithubSha = result.content.sha;
     }
+}
+
+// دوال بديلة للأزرار القديمة حتى لا يحدث أي خطأ عند الضغط عليها
+async function createAndLinkDiskFile() { await loadFromGitHub(); }
+async function linkDiskFile() { await loadFromGitHub(); }
+async function writeDiskFile() { await writeToGitHub(); }
+
+// تشغيل الجلب التلقائي بمجرد جاهزية الصفحة
+window.addEventListener('DOMContentLoaded', () => {
+    setTimeout(loadFromGitHub, 300);
+});
+
 
     function triggerImportJson() {
       document.getElementById('jsonFileInput').click();
