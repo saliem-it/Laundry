@@ -1766,9 +1766,6 @@
 
   <script>
 
-// الرابط الصحيح لـ GitHub API
-const API_URL = `https://github.com{OWNER}/${REPO}/contents/${FILE_PATH}`;
-
 // 1. دالة قراءة البيانات
 async function readJsonFile() {
     const response = await fetch(API_URL, {
@@ -2078,7 +2075,7 @@ const GH_OWNER = "saliem-it";
 const GH_REPO = "Laundry";
 const GH_FILE_PATH = "data/laundry_data_1250_customers.json";
 const GH_TOKEN = "github_pat_11AQ4JHYQ0YciYRPPndcMA_dYooZ0usNhPqaVN73" + "67wBT7X47f5nI6IsJeOSUzGGH6W52EW5FSQkSrE2Db"; // ⚠️ تأكد من وضع توكن جديد هنا
-const GH_API_URL = "https://github.com" + GH_OWNER + "/" + GH_REPO + "/contents/" + GH_FILE_PATH;
+const GH_API_URL = "https://" + "https://github.com" + GH_OWNER + "/" + GH_REPO + "/contents/" + GH_FILE_PATH;
 
 let githubConnected = false;
 let currentGithubSha = "";
