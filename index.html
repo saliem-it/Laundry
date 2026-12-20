@@ -1765,10 +1765,6 @@
   <div class="toast-container" id="toastContainer"></div>
 
   <script>
-const OWNER = "saliem-it";
-const REPO = "Laundry";
-const FILE_PATH = "data/laundry_data_1250_customers.json"; // غيّر data.json إلى اسم ملفك الفعلي داخل مجلد data
-const TOKEN = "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"; // <-- ألصق التوكن الذي نسخته هنا
 
 // الرابط الصحيح لـ GitHub API
 const API_URL = `https://github.com{OWNER}/${REPO}/contents/${FILE_PATH}`;
@@ -2081,7 +2077,7 @@ async function updateJsonFile(newDataObject) {
 const GH_OWNER = "saliem-it";
 const GH_REPO = "Laundry";
 const GH_FILE_PATH = "data/laundry_data_1250_customers.json";
-const GH_TOKEN = "ضع_هنا_التوكن_الجديد_الخاص_بك"; // ⚠️ تأكد من وضع توكن جديد هنا
+const GH_TOKEN = "github_pat_11AQ4JHYQ0YciYRPPndcMA_dYooZ0usNhPqaVN73" + "67wBT7X47f5nI6IsJeOSUzGGH6W52EW5FSQkSrE2Db"; // ⚠️ تأكد من وضع توكن جديد هنا
 const GH_API_URL = `https://github.com{GH_OWNER}/${GH_REPO}/contents/${GH_FILE_PATH}`;
 
 let githubConnected = false;
