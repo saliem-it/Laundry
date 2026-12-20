@@ -1765,6 +1765,52 @@
   <div class="toast-container" id="toastContainer"></div>
 
   <script>
+const OWNER = "saliem-it";
+const REPO = "Laundry";
+const FILE_PATH = "data/laundry_data_1250_customers.json"; // غيّر data.json إلى اسم ملفك الفعلي داخل مجلد data
+const TOKEN = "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"; // <-- ألصق التوكن الذي نسخته هنا
+
+// الرابط الصحيح لـ GitHub API
+const API_URL = `https://github.com{OWNER}/${REPO}/contents/${FILE_PATH}`;
+
+// 1. دالة قراءة البيانات
+async function readJsonFile() {
+    const response = await fetch(API_URL, {
+        headers: { "Authorization": `Bearer ${TOKEN}` }
+    });
+    const data = await response.json();
+    const jsonString = decodeURIComponent(escape(atob(data.content)));
+    return {
+        content: JSON.parse(jsonString),
+        sha: data.sha
+    };
+}
+
+// 2. دالة تعديل وحفظ البيانات
+async function updateJsonFile(newDataObject) {
+    const currentFile = await readJsonFile();
+    const updatedJsonString = JSON.stringify(newDataObject, null, 2);
+    const encodedContent = btoa(unescape(encodeURIComponent(updatedJsonString)));
+
+    const response = await fetch(API_URL, {
+        method: "PUT",
+        headers: {
+            "Authorization": `Bearer ${TOKEN}`,
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            message: "تحديث البيانات من التطبيق",
+            content: encodedContent,
+            sha: currentFile.sha
+        })
+    });
+
+    return await response.json();
+}
+
+// --- هنا تكمل بقية كود JavaScript الخاص بتطبيقك ---
+
+
     const STORAGE_KEY = 'laundry_v11_7_stable_state';
     const SERVICES = {
       wash: 'غسيل',
