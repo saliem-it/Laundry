@@ -2089,6 +2089,7 @@ function enforceDiskFileRequired(notify = false) {
 }
 
 // 2. جلب البيانات من GitHub عند فتح الصفحة
+// 2. جلب البيانات من GitHub عند فتح الصفحة (يدعم الملفات الكبيرة)
 async function loadFromGitHub() {
     try {
         updateSyncStatusBadge('local', 'جاري التحميل من GitHub...');
@@ -2102,11 +2103,26 @@ async function loadFromGitHub() {
 
         const data = await response.json();
         currentGithubSha = data.sha;
-        const jsonString = decodeURIComponent(escape(atob(data.content.replace(/\n/g, ''))));
+        let jsonString = "";
+
+        if (data.content && data.content.trim() !== "") {
+            jsonString = decodeURIComponent(escape(atob(data.content.replace(/\n/g, ''))));
+        } else if (data.download_url) {
+            const rawRes = await fetch(data.download_url + `?t=${Date.now()}`);
+            jsonString = await rawRes.text();
+        }
+
+        // إذا كان الملف فارغاً على GitHub، ارفع البيانات الافتراضية إليه فوراً
+        if (!jsonString || jsonString.trim() === "") {
+            await writeToGitHub();
+            updateSyncStatusBadge('disk', 'متصل بـ GitHub (تمت التهيئة)');
+            return;
+        }
+
         const parsed = JSON.parse(jsonString);
 
         githubConnected = true;
-        diskFileHandle = true; // لإيهام النظام أن الملف الخارجي متصل
+        diskFileHandle = true;
         currentDataFileName = "laundry_data_1250_customers.json";
         currentDataFilePath = "GitHub Cloud (data/laundry_data_1250_customers.json)";
 
@@ -2121,9 +2137,10 @@ async function loadFromGitHub() {
     } catch (err) {
         console.error('GitHub Load Error:', err);
         updateSyncStatusBadge('local', 'وضع المتصفح المحلي');
-        showToast('تعذر الجلب من GitHub، يتم العمل على نسخة المتصفح', 'error');
+        showToast('تعذر الجلب من GitHub — يتم العمل على نسخة المتصفح', 'error');
     }
 }
+
 
 // 3. الحفظ التلقائي إلى GitHub عند أي تعديل في النظام
 function persistState() {
