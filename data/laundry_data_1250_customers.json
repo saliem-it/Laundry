@@ -56,7 +56,7 @@
       "name": "زبون نقدي عام",
       "phone": "0900000000",
       "address": "دمشق - المزة أوتوستراد",
-      "debt": 0,
+      "debt": 101.5,
       "creditBalance": 0
     },
     {
@@ -65,7 +65,7 @@
       "phone": "0932359369",
       "address": "حمص - عكرمة - شارع الحضارة",
       "debt": 0,
-      "creditBalance": 81.39
+      "creditBalance": 39.39
     },
     {
       "id": 3,
@@ -97,7 +97,7 @@
       "phone": "0987136385",
       "address": "حمص - الإنشاءات - بناء النور",
       "debt": 0,
-      "creditBalance": 17.95
+      "creditBalance": 0
     },
     {
       "id": 7,
@@ -130226,6 +130226,332 @@
       "paid": 16.5,
       "remaining": 0,
       "status": "مُسلّم"
+    },
+    {
+      "id": "INV-4581",
+      "paperInvoiceNo": "",
+      "date": "2026-12-20T15:26:31.804Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "courierId": 1,
+      "courierName": "استلام / تسليم مباشر في المركز",
+      "deliveryMode": "استلام وتوصيل عبر الوسيط",
+      "carpetNote": "",
+      "items": [
+        {
+          "itemId": 5,
+          "name": "فستان سهرة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 14,
+          "lineTotal": 14
+        },
+        {
+          "itemId": 7,
+          "name": "بطانية مزدوجة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 18,
+          "lineTotal": 18
+        },
+        {
+          "itemId": 9,
+          "name": "روب طبي / معطف عمل",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 7,
+          "lineTotal": 7
+        },
+        {
+          "itemId": 11,
+          "name": "لحاف فايبر كبير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 20,
+          "lineTotal": 20
+        },
+        {
+          "itemId": 13,
+          "name": "عباية نسائية مطرزة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 2,
+          "price": 11,
+          "lineTotal": 22
+        },
+        {
+          "itemId": 10,
+          "name": "شال / كوفية صوف",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 4.5,
+          "lineTotal": 4.5
+        },
+        {
+          "itemId": 6,
+          "name": "معطف شتوي ثقيل",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 16,
+          "lineTotal": 16
+        }
+      ],
+      "subtotal": 101.5,
+      "discount": 0,
+      "total": 101.5,
+      "creditUsed": 0,
+      "paidCash": 0,
+      "surplusFuture": 0,
+      "paid": 0,
+      "remaining": 101.5,
+      "status": "قيد التنفيذ"
+    },
+    {
+      "id": "INV-4582",
+      "paperInvoiceNo": "",
+      "date": "2026-12-20T15:26:42.625Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "courierId": 1,
+      "courierName": "استلام / تسليم مباشر في المركز",
+      "deliveryMode": "استلام وتوصيل عبر الوسيط",
+      "carpetNote": "",
+      "items": [
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 5,
+          "lineTotal": 5
+        },
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 15,
+          "lineTotal": 15
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 10,
+          "lineTotal": 10
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 6,
+          "lineTotal": 6
+        }
+      ],
+      "subtotal": 36,
+      "discount": 0,
+      "total": 36,
+      "creditUsed": 0,
+      "paidCash": 36,
+      "surplusFuture": 0,
+      "paid": 36,
+      "remaining": 0,
+      "status": "قيد التنفيذ"
+    },
+    {
+      "id": "INV-4583",
+      "paperInvoiceNo": "",
+      "date": "2026-12-20T15:37:36.551Z",
+      "customerId": 1,
+      "customerName": "زبون نقدي عام",
+      "courierId": 1,
+      "courierName": "استلام / تسليم مباشر في المركز",
+      "deliveryMode": "استلام وتوصيل عبر الوسيط",
+      "carpetNote": "",
+      "items": [
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 5,
+          "lineTotal": 5
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 6,
+          "lineTotal": 6
+        },
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 4,
+          "lineTotal": 4
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 4.5,
+          "lineTotal": 4.5
+        }
+      ],
+      "subtotal": 19.5,
+      "discount": 0,
+      "total": 19.5,
+      "creditUsed": 0,
+      "paidCash": 19.5,
+      "surplusFuture": 0,
+      "paid": 19.5,
+      "remaining": 0,
+      "status": "قيد التنفيذ"
+    },
+    {
+      "id": "INV-4584",
+      "paperInvoiceNo": "",
+      "date": "2026-12-20T15:57:39.160Z",
+      "customerId": 2,
+      "customerName": "يارا سليمان",
+      "courierId": 1,
+      "courierName": "استلام / تسليم مباشر في المركز",
+      "deliveryMode": "استلام وتوصيل عبر الوسيط",
+      "carpetNote": "",
+      "items": [
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 2,
+          "price": 5,
+          "lineTotal": 10
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 6,
+          "lineTotal": 6
+        },
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 15,
+          "lineTotal": 15
+        },
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 4,
+          "lineTotal": 4
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 7,
+          "lineTotal": 7
+        }
+      ],
+      "subtotal": 42,
+      "discount": 0,
+      "total": 42,
+      "creditUsed": 42,
+      "paidCash": 0,
+      "surplusFuture": 0,
+      "paid": 42,
+      "remaining": 0,
+      "status": "مُسلّم"
+    },
+    {
+      "id": "INV-4585",
+      "paperInvoiceNo": "",
+      "date": "2026-12-24T15:49:09.384Z",
+      "customerId": 6,
+      "customerName": "هدى الدمشقي",
+      "courierId": 1,
+      "courierName": "استلام / تسليم مباشر في المركز",
+      "deliveryMode": "استلام وتوصيل عبر الوسيط",
+      "carpetNote": "",
+      "items": [
+        {
+          "itemId": 1,
+          "name": "قميص رجالي",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 2,
+          "price": 5,
+          "lineTotal": 10
+        },
+        {
+          "itemId": 2,
+          "name": "بنطال قماش / جينز",
+          "serviceKey": "wash",
+          "serviceLabel": "غسيل",
+          "qty": 1,
+          "price": 6,
+          "lineTotal": 6
+        },
+        {
+          "itemId": 3,
+          "name": "بدلة رسمية كاملة",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 12,
+          "lineTotal": 12
+        },
+        {
+          "itemId": 4,
+          "name": "شرشف / غطاء سرير",
+          "serviceKey": "iron",
+          "serviceLabel": "كوي",
+          "qty": 1,
+          "price": 7,
+          "lineTotal": 7
+        }
+      ],
+      "subtotal": 35,
+      "discount": 0,
+      "total": 35,
+      "creditUsed": 17.95,
+      "paidCash": 17.05,
+      "surplusFuture": 0,
+      "paid": 35,
+      "remaining": 0,
+      "status": "قيد التنفيذ"
     }
   ],
   "cashbox": [
@@ -152516,6 +152842,30 @@
       "category": "مبيعات فواتير",
       "desc": "فاتورة INV-4579 - زبون نقدي عام",
       "amount": 22.5
+    },
+    {
+      "id": 2787,
+      "date": "2026-12-20T15:26:42.625Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-4582 - زبون نقدي عام",
+      "amount": 36
+    },
+    {
+      "id": 2788,
+      "date": "2026-12-20T15:37:36.551Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-4583 - زبون نقدي عام",
+      "amount": 19.5
+    },
+    {
+      "id": 2789,
+      "date": "2026-12-24T15:49:09.384Z",
+      "type": "income",
+      "category": "مبيعات فواتير",
+      "desc": "فاتورة INV-4585 - هدى الدمشقي",
+      "amount": 17.05
     }
   ],
   "couriers": [
